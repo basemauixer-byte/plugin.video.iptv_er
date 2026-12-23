@@ -1,0 +1,256 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_gb\n"
+
+msgctxt "#30000"
+msgid "[COLOR orange]►[/COLOR] CATALOGUE"
+msgstr "[COLOR orange]►[/COLOR] CATALOGUE"
+
+msgctxt "#30010"
+msgid "[COLOR orange]►[/COLOR] PLAYBACK"
+msgstr "[COLOR orange]►[/COLOR] PLAYBACK"
+
+msgctxt "#30020"
+msgid "[COLOR orange]►[/COLOR] TV GUIDE"
+msgstr "[COLOR orange]►[/COLOR] TV GUIDE"
+
+msgctxt "#30030"
+msgid "[COLOR orange]►[/COLOR] PVR · LIVE TV"
+msgstr "[COLOR orange]►[/COLOR] PVR · LIVE TV"
+
+msgctxt "#30040"
+msgid "[COLOR orange]►[/COLOR] AF3 WIDGETS"
+msgstr "[COLOR orange]►[/COLOR] AF3 WIDGETS"
+
+msgctxt "#30100"
+msgid "[COLOR limegreen][    BASIC CATALOGUE SETTINGS    ][/COLOR]"
+msgstr "[COLOR limegreen][    BASIC CATALOGUE SETTINGS    ][/COLOR]"
+
+msgctxt "#30101"
+msgid "[COLOR limegreen][    APPEARANCE AND ARTWORK    ][/COLOR]"
+msgstr "[COLOR limegreen][    APPEARANCE AND ARTWORK    ][/COLOR]"
+
+msgctxt "#30110"
+msgid "[COLOR limegreen][    STREAMS AND PLAYER    ][/COLOR]"
+msgstr "[COLOR limegreen][    STREAMS AND PLAYER    ][/COLOR]"
+
+msgctxt "#30120"
+msgid "[COLOR limegreen][    CZECH AND EXTERNAL EPG    ][/COLOR]"
+msgstr "[COLOR limegreen][    CZECH AND EXTERNAL EPG    ][/COLOR]"
+
+msgctxt "#30130"
+msgid "[COLOR limegreen][    KODI PVR INTEGRATION (IPTV SIMPLE)    ][/COLOR]"
+msgstr "[COLOR limegreen][    KODI PVR INTEGRATION (IPTV SIMPLE)    ][/COLOR]"
+
+msgctxt "#30131"
+msgid "[COLOR limegreen][    PVR CHANNEL SCOPE AND MODE    ][/COLOR]"
+msgstr "[COLOR limegreen][    PVR CHANNEL SCOPE AND MODE    ][/COLOR]"
+
+msgctxt "#30140"
+msgid "[COLOR limegreen][    WIDGET SPEED AND CACHING    ][/COLOR]"
+msgstr "[COLOR limegreen][    WIDGET SPEED AND CACHING    ][/COLOR]"
+
+msgctxt "#30001"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  AUTO REFRESH"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  AUTO REFRESH"
+
+msgctxt "#30002"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  REFRESH INTERVAL [ HOURS ]"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  REFRESH INTERVAL [ HOURS ]"
+
+msgctxt "#30003"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  CHANNELS PER PAGE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  CHANNELS PER PAGE"
+
+msgctxt "#30005"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  APPEARANCE  :  SHOW ADD-ON FANART"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  APPEARANCE  :  SHOW ADD-ON FANART"
+
+msgctxt "#30006"
+msgid "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]SYNC CATALOGUE NOW[/COLOR]"
+msgstr "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]SYNC CATALOGUE NOW[/COLOR]"
+
+msgctxt "#30011"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  HTTP REACHABILITY BEFORE PLAY"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  HTTP REACHABILITY BEFORE PLAY"
+
+msgctxt "#30012"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  BACKGROUND STREAM CHECK"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  BACKGROUND STREAM CHECK"
+
+msgctxt "#30013"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  ADAPTIVE  :  USE INPUTSTREAM ADAPTIVE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  ADAPTIVE  :  USE INPUTSTREAM ADAPTIVE"
+
+msgctxt "#30014"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  STABILITY  :  STOP STALLED STREAM"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  STABILITY  :  STOP STALLED STREAM"
+
+msgctxt "#30021"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  XMLTV URL (.xml / .xml.gz)"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  XMLTV URL (.xml / .xml.gz)"
+
+msgctxt "#30022"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  AUTO UPDATE XMLTV"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  AUTO UPDATE XMLTV"
+
+msgctxt "#30023"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CZECH EPG  :  AUTOMATIC TV GUIDE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CZECH EPG  :  AUTOMATIC TV GUIDE"
+
+msgctxt "#30024"
+msgid "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]UPDATE TV GUIDE NOW[/COLOR]"
+msgstr "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]UPDATE TV GUIDE NOW[/COLOR]"
+
+msgctxt "#30031"
+msgid "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]CONFIGURE IPTV SIMPLE CLIENT[/COLOR]"
+msgstr "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]CONFIGURE IPTV SIMPLE CLIENT[/COLOR]"
+
+msgctxt "#30032"
+msgid "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]REGENERATE PVR M3U & EPG[/COLOR]"
+msgstr "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]REGENERATE PVR M3U & EPG[/COLOR]"
+
+msgctxt "#30033"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  AUTO UPDATE PVR FILES"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  AUTO UPDATE PVR FILES"
+
+msgctxt "#30034"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  CHANNELS INCLUDED IN PVR"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  CHANNELS INCLUDED IN PVR"
+
+msgctxt "#30035"
+msgid "CZ + SK + FAVOURITES (RECOMMENDED)"
+msgstr "CZ + SK + FAVOURITES (RECOMMENDED)"
+
+msgctxt "#30036"
+msgid "CZ + FAVOURITES ONLY"
+msgstr "CZ + FAVOURITES ONLY"
+
+msgctxt "#30037"
+msgid "FAVOURITES ONLY"
+msgstr "FAVOURITES ONLY"
+
+msgctxt "#30038"
+msgid "CZ + SK + EN (GB/US) + FAVOURITES"
+msgstr "CZ + SK + EN (GB/US) + FAVOURITES"
+
+msgctxt "#30039"
+msgid "ALL CHANNELS"
+msgstr "ALL CHANNELS"
+
+msgctxt "#30050"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  USE DYNAMIC RESOLVER (FALLBACK)"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  USE DYNAMIC RESOLVER (FALLBACK)"
+
+msgctxt "#30051"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  STARTING CHANNEL NUMBER"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  STARTING CHANNEL NUMBER"
+
+msgctxt "#30041"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  DEFAULT ITEM LIMIT"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  DEFAULT ITEM LIMIT"
+
+msgctxt "#30042"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CACHE  :  WIDGET CACHE TTL [ SECONDS ]"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CACHE  :  WIDGET CACHE TTL [ SECONDS ]"
+
+msgctxt "#30043"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  PREFER CHANNELS WITH EPG"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  PREFER CHANNELS WITH EPG"
+
+msgctxt "#30044"
+msgid "[B][COLOR orange]    [ CACHE ]  :  [/COLOR][/B][COLOR white]CLEAR WIDGET CACHE[/COLOR]"
+msgstr "[B][COLOR orange]    [ CACHE ]  :  [/COLOR][/B][COLOR white]CLEAR WIDGET CACHE[/COLOR]"
+
+msgctxt "#30201"
+msgid "Automatically refreshes the channel and stream database in the background."
+msgstr "Automatically refreshes the channel and stream database in the background."
+
+msgctxt "#30202"
+msgid "Minimum interval in hours between automatic catalogue updates."
+msgstr "Minimum interval in hours between automatic catalogue updates."
+
+msgctxt "#30203"
+msgid "Maximum number of channels displayed per directory page."
+msgstr "Maximum number of channels displayed per directory page."
+
+msgctxt "#30205"
+msgid "Sets the add-on fanart background for Arctic Fuse 3 views and widgets."
+msgstr "Sets the add-on fanart background for Arctic Fuse 3 views and widgets."
+
+msgctxt "#30206"
+msgid "Downloads the latest channel list, streams and metadata immediately."
+msgstr "Downloads the latest channel list, streams and metadata immediately."
+
+msgctxt "#30211"
+msgid "Tests up to 5 stream sources in parallel including HLS segments before playback (max 3 s)."
+msgstr "Tests up to 5 stream sources in parallel including HLS segments before playback (max 3 s)."
+
+msgctxt "#30212"
+msgid "Checks 5 unverified streams every 30 minutes when nothing is playing."
+msgstr "Checks 5 unverified streams every 30 minutes when nothing is playing."
+
+msgctxt "#30213"
+msgid "Uses InputStream Adaptive for HLS (.m3u8) and DASH (.mpd) streams when installed."
+msgstr "Uses InputStream Adaptive for HLS (.m3u8) and DASH (.mpd) streams when installed."
+
+msgctxt "#30214"
+msgid "Automatically stops a frozen/stalled stream after 12 seconds to prevent Kodi hangs and switches to a backup source."
+msgstr "Automatically stops a frozen/stalled stream after 12 seconds to prevent Kodi hangs and switches to a backup source."
+
+msgctxt "#30221"
+msgid "Optional external XMLTV URL (.xml or .xml.gz) for additional stations."
+msgstr "Optional external XMLTV URL (.xml or .xml.gz) for additional stations."
+
+msgctxt "#30222"
+msgid "Automatically refreshes the external XMLTV guide every 6 hours."
+msgstr "Automatically refreshes the external XMLTV guide every 6 hours."
+
+msgctxt "#30223"
+msgid "Automatically downloads and pairs the Czech TV guide (EPG) and station logos."
+msgstr "Automatically downloads and pairs the Czech TV guide (EPG) and station logos."
+
+msgctxt "#30224"
+msgid "Updates both Czech and external TV guides and refreshes PVR EPG."
+msgstr "Updates both Czech and external TV guides and refreshes PVR EPG."
+
+msgctxt "#30231"
+msgid "Installs, configures and enables Kodi PVR IPTV Simple Client to use IPTV.ER files in userdata/DATA--IPTV."
+msgstr "Installs, configures and enables Kodi PVR IPTV Simple Client to use IPTV.ER files in userdata/DATA--IPTV."
+
+msgctxt "#30232"
+msgid "Exports pvr.m3u8 and pvr-epg.xml into userdata/DATA--IPTV and reloads PVR."
+msgstr "Exports pvr.m3u8 and pvr-epg.xml into userdata/DATA--IPTV and reloads PVR."
+
+msgctxt "#30233"
+msgid "Automatically updates pvr.m3u8 and pvr-epg.xml when catalogue, EPG or favourites change."
+msgstr "Automatically updates pvr.m3u8 and pvr-epg.xml when catalogue, EPG or favourites change."
+
+msgctxt "#30234"
+msgid "Limits channels exported to Kodi PVR for faster Live TV loading."
+msgstr "Limits channels exported to Kodi PVR for faster Live TV loading."
+
+msgctxt "#30250"
+msgid "Routes PVR playback through IPTV.ER for multi-stream fallback and HTTP headers. Disable for direct URLs."
+msgstr "Routes PVR playback through IPTV.ER for multi-stream fallback and HTTP headers. Disable for direct URLs."
+
+msgctxt "#30251"
+msgid "Starting channel number assigned in the exported PVR playlist."
+msgstr "Starting channel number assigned in the exported PVR playlist."
+
+msgctxt "#30241"
+msgid "Default maximum number of items returned for Arctic Fuse 3 widgets."
+msgstr "Default maximum number of items returned for Arctic Fuse 3 widgets."
+
+msgctxt "#30242"
+msgid "How long widget results stay cached in RAM/SQLite (0 disables caching)."
+msgstr "How long widget results stay cached in RAM/SQLite (0 disables caching)."
+
+msgctxt "#30243"
+msgid "Places channels with active EPG programmes first in AF3 widgets."
+msgstr "Places channels with active EPG programmes first in AF3 widgets."
+
+msgctxt "#30244"
+msgid "Clears cached widget and list data immediately."
+msgstr "Clears cached widget and list data immediately."

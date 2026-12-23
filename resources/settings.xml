@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<settings version="1">
+  <section id="plugin.video.iptv_er">
+    <category id="catalogue" label="30000" help="">
+      <group id="1" label="30100">
+        <setting id="auto_sync" type="boolean" label="30001" help="30201">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="sync_hours" type="integer" label="30002" help="30202">
+          <level>0</level>
+          <default>24</default>
+          <constraints>
+            <minimum>6</minimum>
+            <step>6</step>
+            <maximum>168</maximum>
+          </constraints>
+          <control type="slider" format="integer"/>
+          <dependencies>
+            <dependency type="enable" setting="auto_sync" operator="is">true</dependency>
+          </dependencies>
+        </setting>
+        <setting id="page_size" type="integer" label="30003" help="30203">
+          <level>0</level>
+          <default>60</default>
+          <constraints>
+            <minimum>20</minimum>
+            <step>10</step>
+            <maximum>150</maximum>
+          </constraints>
+          <control type="slider" format="integer"/>
+        </setting>
+        <setting id="action_sync" type="action" label="30006" help="30206">
+          <level>0</level>
+          <control type="button" format="action">
+            <data>RunPlugin(plugin://plugin.video.iptv_er/?action=sync)</data>
+          </control>
+        </setting>
+      </group>
+      <group id="2" label="30101">
+        <setting id="fanart" type="boolean" label="30005" help="30205">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+    </category>
+
+    <category id="playback" label="30010" help="">
+      <group id="1" label="30110">
+        <setting id="preflight" type="boolean" label="30011" help="30211">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="stall_watchdog" type="boolean" label="30014" help="30214">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="health_background" type="boolean" label="30012" help="30212">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="adaptive" type="boolean" label="30013" help="30213">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+    </category>
+
+    <category id="epg" label="30020" help="">
+      <group id="1" label="30120">
+        <setting id="auto_cz_epg" type="boolean" label="30023" help="30223">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="epg_url" type="string" label="30021" help="30221">
+          <level>0</level>
+          <default/>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>30021</heading>
+          </control>
+        </setting>
+        <setting id="auto_epg" type="boolean" label="30022" help="30222">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="action_sync_epg" type="action" label="30024" help="30224">
+          <level>0</level>
+          <control type="button" format="action">
+            <data>RunPlugin(plugin://plugin.video.iptv_er/?action=sync_epg)</data>
+          </control>
+        </setting>
+      </group>
+    </category>
+
+    <category id="pvr" label="30030" help="">
+      <group id="1" label="30130">
+        <setting id="action_setup_pvr" type="action" label="30031" help="30231">
+          <level>0</level>
+          <control type="button" format="action">
+            <data>RunPlugin(plugin://plugin.video.iptv_er/?action=setup_pvr)</data>
+          </control>
+        </setting>
+        <setting id="action_refresh_pvr" type="action" label="30032" help="30232">
+          <level>0</level>
+          <control type="button" format="action">
+            <data>RunPlugin(plugin://plugin.video.iptv_er/?action=refresh_pvr)</data>
+          </control>
+        </setting>
+        <setting id="pvr_auto_refresh" type="boolean" label="30033" help="30233">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="2" label="30131">
+        <setting id="pvr_scope" type="integer" label="30034" help="30234">
+          <level>0</level>
+          <default>0</default>
+          <constraints>
+            <options>
+              <option label="30035">0</option>
+              <option label="30036">1</option>
+              <option label="30037">2</option>
+              <option label="30038">3</option>
+              <option label="30039">4</option>
+            </options>
+          </constraints>
+          <control type="list" format="string">
+            <heading>30034</heading>
+          </control>
+        </setting>
+        <setting id="pvr_resolver" type="boolean" label="30050" help="30250">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="pvr_start_num" type="integer" label="30051" help="30251">
+          <level>0</level>
+          <default>1</default>
+          <constraints>
+            <minimum>1</minimum>
+            <step>1</step>
+            <maximum>1000</maximum>
+          </constraints>
+          <control type="edit" format="integer">
+            <heading>30051</heading>
+          </control>
+        </setting>
+      </group>
+    </category>
+
+    <category id="widgets" label="30040" help="">
+      <group id="1" label="30140">
+        <setting id="widget_limit" type="integer" label="30041" help="30241">
+          <level>0</level>
+          <default>25</default>
+          <constraints>
+            <minimum>10</minimum>
+            <step>5</step>
+            <maximum>100</maximum>
+          </constraints>
+          <control type="slider" format="integer"/>
+        </setting>
+        <setting id="widget_cache_ttl" type="integer" label="30042" help="30242">
+          <level>0</level>
+          <default>120</default>
+          <constraints>
+            <minimum>0</minimum>
+            <step>30</step>
+            <maximum>600</maximum>
+          </constraints>
+          <control type="slider" format="integer"/>
+        </setting>
+        <setting id="widget_prefer_epg" type="boolean" label="30043" help="30243">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="action_clear_cache" type="action" label="30044" help="30244">
+          <level>0</level>
+          <control type="button" format="action">
+            <data>RunPlugin(plugin://plugin.video.iptv_er/?action=clear_cache)</data>
+          </control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

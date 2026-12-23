@@ -1,0 +1,256 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs_cz\n"
+
+msgctxt "#30000"
+msgid "[COLOR orange]►[/COLOR] CATALOGUE"
+msgstr "[COLOR orange]►[/COLOR] KATALOG"
+
+msgctxt "#30010"
+msgid "[COLOR orange]►[/COLOR] PLAYBACK"
+msgstr "[COLOR orange]►[/COLOR] PŘEHRÁVÁNÍ"
+
+msgctxt "#30020"
+msgid "[COLOR orange]►[/COLOR] TV GUIDE"
+msgstr "[COLOR orange]►[/COLOR] TV PROGRAM"
+
+msgctxt "#30030"
+msgid "[COLOR orange]►[/COLOR] PVR · LIVE TV"
+msgstr "[COLOR orange]►[/COLOR] PVR · LIVE TV"
+
+msgctxt "#30040"
+msgid "[COLOR orange]►[/COLOR] AF3 WIDGETS"
+msgstr "[COLOR orange]►[/COLOR] WIDGETY AF3"
+
+msgctxt "#30100"
+msgid "[COLOR limegreen][    BASIC CATALOGUE SETTINGS    ][/COLOR]"
+msgstr "[COLOR limegreen][    ZÁKLADNÍ NASTAVENÍ KATALOGU    ][/COLOR]"
+
+msgctxt "#30101"
+msgid "[COLOR limegreen][    APPEARANCE AND ARTWORK    ][/COLOR]"
+msgstr "[COLOR limegreen][    VZHLED A GRAFIKA    ][/COLOR]"
+
+msgctxt "#30110"
+msgid "[COLOR limegreen][    STREAMS AND PLAYER    ][/COLOR]"
+msgstr "[COLOR limegreen][    STREAMY A PŘEHRÁVAČ    ][/COLOR]"
+
+msgctxt "#30120"
+msgid "[COLOR limegreen][    CZECH AND EXTERNAL EPG    ][/COLOR]"
+msgstr "[COLOR limegreen][    ČESKÝ A EXTERNÍ TV PROGRAM (EPG)    ][/COLOR]"
+
+msgctxt "#30130"
+msgid "[COLOR limegreen][    KODI PVR INTEGRATION (IPTV SIMPLE)    ][/COLOR]"
+msgstr "[COLOR limegreen][    INTEGRACE KODI PVR (IPTV SIMPLE)    ][/COLOR]"
+
+msgctxt "#30131"
+msgid "[COLOR limegreen][    PVR CHANNEL SCOPE AND MODE    ][/COLOR]"
+msgstr "[COLOR limegreen][    ROZSAH A REŽIM PVR STANIC    ][/COLOR]"
+
+msgctxt "#30140"
+msgid "[COLOR limegreen][    WIDGET SPEED AND CACHING    ][/COLOR]"
+msgstr "[COLOR limegreen][    RYCHLOST A CACHE WIDGETŮ    ][/COLOR]"
+
+msgctxt "#30001"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  AUTO REFRESH"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  KATALOG  :  AUTOMATICKÁ AKTUALIZACE"
+
+msgctxt "#30002"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  REFRESH INTERVAL [ HOURS ]"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  KATALOG  :  INTERVAL AKTUALIZACE [ HOD ]"
+
+msgctxt "#30003"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CATALOGUE  :  CHANNELS PER PAGE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  KATALOG  :  STANIC NA STRÁNKU"
+
+msgctxt "#30005"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  APPEARANCE  :  SHOW ADD-ON FANART"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  VZHLED  :  ZOBRAZOVAT FANART ADDONU"
+
+msgctxt "#30006"
+msgid "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]SYNC CATALOGUE NOW[/COLOR]"
+msgstr "[B][COLOR orange]    [ AKCE ]  :  [/COLOR][/B][COLOR white]AKTUALIZOVAT KATALOG NYNÍ[/COLOR]"
+
+msgctxt "#30011"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  HTTP REACHABILITY BEFORE PLAY"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  KONTROLA  :  OVĚŘIT HTTP PŘED SPUŠTĚNÍM"
+
+msgctxt "#30012"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CHECK  :  BACKGROUND STREAM CHECK"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  KONTROLA  :  OVĚŘOVÁNÍ NA POZADÍ"
+
+msgctxt "#30013"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  ADAPTIVE  :  USE INPUTSTREAM ADAPTIVE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  ADAPTIVE  :  POUŽÍT INPUTSTREAM ADAPTIVE"
+
+msgctxt "#30014"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  STABILITY  :  STOP STALLED STREAM"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  STABILITA  :  ZASTAVIT ZAMRZÁVAJÍCÍ STREAM"
+
+msgctxt "#30021"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  XMLTV URL (.xml / .xml.gz)"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNÍ EPG  :  XMLTV URL (.xml / .xml.gz)"
+
+msgctxt "#30022"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNAL EPG  :  AUTO UPDATE XMLTV"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  EXTERNÍ EPG  :  AUTOMATICKÁ AKTUALIZACE"
+
+msgctxt "#30023"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CZECH EPG  :  AUTOMATIC TV GUIDE"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  ČESKÝ EPG  :  AUTOMATICKÝ TV PROGRAM"
+
+msgctxt "#30024"
+msgid "[B][COLOR orange]    [ ACTION ]  :  [/COLOR][/B][COLOR white]UPDATE TV GUIDE NOW[/COLOR]"
+msgstr "[B][COLOR orange]    [ AKCE ]  :  [/COLOR][/B][COLOR white]AKTUALIZOVAT TV PROGRAM NYNÍ[/COLOR]"
+
+msgctxt "#30031"
+msgid "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]CONFIGURE IPTV SIMPLE CLIENT[/COLOR]"
+msgstr "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]NASTAVIT IPTV SIMPLE CLIENT[/COLOR]"
+
+msgctxt "#30032"
+msgid "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]REGENERATE PVR M3U & EPG[/COLOR]"
+msgstr "[B][COLOR orange]    [ PVR ]  :  [/COLOR][/B][COLOR white]OBNOVIT PVR PLAYLIST A EPG[/COLOR]"
+
+msgctxt "#30033"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  AUTO UPDATE PVR FILES"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  AUTOMATICKY AKTUALIZOVAT PVR"
+
+msgctxt "#30034"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  CHANNELS INCLUDED IN PVR"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  ROZSAH STANIC PRO PVR"
+
+msgctxt "#30035"
+msgid "CZ + SK + FAVOURITES (RECOMMENDED)"
+msgstr "CZ + SK + OBLÍBENÉ (DOPORUČENO)"
+
+msgctxt "#30036"
+msgid "CZ + FAVOURITES ONLY"
+msgstr "POUZE CZ + OBLÍBENÉ"
+
+msgctxt "#30037"
+msgid "FAVOURITES ONLY"
+msgstr "POUZE OBLÍBENÉ"
+
+msgctxt "#30038"
+msgid "CZ + SK + EN (GB/US) + FAVOURITES"
+msgstr "CZ + SK + EN (GB/US) + OBLÍBENÉ"
+
+msgctxt "#30039"
+msgid "ALL CHANNELS"
+msgstr "VŠECHNY STANICE"
+
+msgctxt "#30050"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  USE DYNAMIC RESOLVER (FALLBACK)"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  POUŽÍT DYNAMICKÝ RESOLVER (FALLBACK)"
+
+msgctxt "#30051"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  STARTING CHANNEL NUMBER"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  PVR  :  POČÁTEČNÍ ČÍSLO STANICE"
+
+msgctxt "#30041"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  DEFAULT ITEM LIMIT"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETY  :  VÝCHOZÍ POČET POLOŽEK"
+
+msgctxt "#30042"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  CACHE  :  WIDGET CACHE TTL [ SECONDS ]"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  CACHE  :  PLATNOST CACHE WIDGETŮ [ SEK ]"
+
+msgctxt "#30043"
+msgid "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETS  :  PREFER CHANNELS WITH EPG"
+msgstr "[B][COLOR orange]    ►  [/COLOR][/B]  WIDGETY  :  UPŘEDNOSTNIT STANICE S EPG"
+
+msgctxt "#30044"
+msgid "[B][COLOR orange]    [ CACHE ]  :  [/COLOR][/B][COLOR white]CLEAR WIDGET CACHE[/COLOR]"
+msgstr "[B][COLOR orange]    [ CACHE ]  :  [/COLOR][/B][COLOR white]VYMAZAT CACHE WIDGETŮ[/COLOR]"
+
+msgctxt "#30201"
+msgid "Automatically refreshes the channel and stream database in the background."
+msgstr "Automaticky aktualizuje databázi stanic a streamů na pozadí."
+
+msgctxt "#30202"
+msgid "Minimum interval in hours between automatic catalogue updates."
+msgstr "Minimální interval v hodinách mezi automatickými aktualizacemi katalogu."
+
+msgctxt "#30203"
+msgid "Maximum number of channels displayed per directory page."
+msgstr "Maximální počet stanic zobrazených na jedné stránce katalogu."
+
+msgctxt "#30205"
+msgid "Sets the add-on fanart background for Arctic Fuse 3 views and widgets."
+msgstr "Nastaví fanart pozadí doplňku pro pohledy a widgety Arctic Fuse 3."
+
+msgctxt "#30206"
+msgid "Downloads the latest channel list, streams and metadata immediately."
+msgstr "Okamžitě stáhne nejnovější seznam stanic, streamy a metadata."
+
+msgctxt "#30211"
+msgid "Tests up to 5 stream sources in parallel including HLS segments before playback (max 3 s)."
+msgstr "Před spuštěním paralelně ověří dostupnost až 5 zdrojů včetně HLS segmentů (max. 3 s)."
+
+msgctxt "#30212"
+msgid "Checks 5 unverified streams every 30 minutes when nothing is playing."
+msgstr "Každých 30 minut na pozadí ověří 5 streamů, pokud nic nepřehráváte."
+
+msgctxt "#30213"
+msgid "Uses InputStream Adaptive for HLS (.m3u8) and DASH (.mpd) streams when installed."
+msgstr "Použije InputStream Adaptive pro HLS (.m3u8) a DASH (.mpd) streamy, pokud je nainstalován."
+
+msgctxt "#30214"
+msgid "Automatically stops a frozen/stalled stream after 12 seconds to prevent Kodi hangs and switches to a backup source."
+msgstr "Automaticky zastaví zamrzlý nebo zacyklený stream po 12 sekundách, aby Kodi nezamrzlo, a zkusí záložní zdroj."
+
+msgctxt "#30221"
+msgid "Optional external XMLTV URL (.xml or .xml.gz) for additional stations."
+msgstr "Volitelná adresa externího XMLTV (.xml nebo .xml.gz) pro další stanice."
+
+msgctxt "#30222"
+msgid "Automatically refreshes the external XMLTV guide every 6 hours."
+msgstr "Automaticky aktualizuje externí XMLTV program každých 6 hodin."
+
+msgctxt "#30223"
+msgid "Automatically downloads and pairs the Czech TV guide (EPG) and station logos."
+msgstr "Automaticky stahuje a páruje český TV program (EPG) a loga stanic."
+
+msgctxt "#30224"
+msgid "Updates both Czech and external TV guides and refreshes PVR EPG."
+msgstr "Aktualizuje český i externí TV program a obnoví EPG pro PVR."
+
+msgctxt "#30231"
+msgid "Installs, configures and enables Kodi PVR IPTV Simple Client to use IPTV.ER files in userdata/DATA--IPTV."
+msgstr "Nainstaluje, nastaví a aktivuje PVR IPTV Simple Client tak, aby používal soubory IPTV.ER v userdata/DATA--IPTV."
+
+msgctxt "#30232"
+msgid "Exports pvr.m3u8 and pvr-epg.xml into userdata/DATA--IPTV and reloads PVR."
+msgstr "Vyexportuje pvr.m3u8 a pvr-epg.xml do userdata/DATA--IPTV a obnoví PVR."
+
+msgctxt "#30233"
+msgid "Automatically updates pvr.m3u8 and pvr-epg.xml when catalogue, EPG or favourites change."
+msgstr "Automaticky aktualizuje pvr.m3u8 a pvr-epg.xml při změně katalogu, EPG nebo oblíbených."
+
+msgctxt "#30234"
+msgid "Limits channels exported to Kodi PVR for faster Live TV loading."
+msgstr "Určuje, které stanice se exportují do Kodi PVR pro rychlé načítání Živého vysílání."
+
+msgctxt "#30250"
+msgid "Routes PVR playback through IPTV.ER for multi-stream fallback and HTTP headers. Disable for direct URLs."
+msgstr "Přehrává PVR kanály přes IPTV.ER kvůli záložním streamům a HTTP hlavičkám. Vypněte pro přímé URL."
+
+msgctxt "#30251"
+msgid "Starting channel number assigned in the exported PVR playlist."
+msgstr "Počáteční číslo stanice v exportovaném PVR playlistu."
+
+msgctxt "#30241"
+msgid "Default maximum number of items returned for Arctic Fuse 3 widgets."
+msgstr "Výchozí maximální počet položek vrácených do widgetů Arctic Fuse 3."
+
+msgctxt "#30242"
+msgid "How long widget results stay cached in RAM/SQLite (0 disables caching)."
+msgstr "Jak dlouho zůstávají výsledky widgetů uložené v RAM/SQLite cache (0 = vypnuto)."
+
+msgctxt "#30243"
+msgid "Places channels with active EPG programmes first in AF3 widgets."
+msgstr "Ve widgetech AF3 řadí přednostně stanice s aktivním EPG programem."
+
+msgctxt "#30244"
+msgid "Clears cached widget and list data immediately."
+msgstr "Okamžitě vymaže mezipaměť widgetů a seznamů."

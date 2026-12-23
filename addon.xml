@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<addon id="plugin.video.iptv_er"
+       version="10.10.00"
+       name="[B][COLOR orange]| IPTV.ER |[/COLOR][/B]"
+       provider-name="[COLOR orange][  Mau!X ER  ][/COLOR]">
+
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+
+  <extension point="xbmc.service" library="service.py"/>
+
+  <extension point="xbmc.addon.metadata">
+
+    <summary lang="cs_CZ">IPTV katalog s podporou PVR, českého EPG, Arctic Fuse 3 a Yatse</summary>
+    <summary lang="en_GB">IPTV catalogue with PVR, Czech EPG, Arctic Fuse 3 and Yatse support</summary>
+
+    <description lang="cs_CZ">Rychlý katalog živého vysílání s integrací Kodi PVR (IPTV Simple Client), automatickým českým TV programem (EPG), cache widgety pro Arctic Fuse 3 a lokální grafikou pro Yatse.</description>
+    <description lang="en_GB">Fast live TV catalogue with Kodi PVR integration (IPTV Simple Client), automatic Czech EPG, cached Arctic Fuse 3 widgets and local artwork for Yatse.</description>
+
+
+    <reuselanguageinvoker>true</reuselanguageinvoker>
+
+
+    <license>GPL-3.0</license>
+    <platform>all</platform>
+    <language>cs_cz</language>
+
+    <author>Mau!X ER</author>
+    <email>griperstone@gmail.com</email>
+    <website>https://xbmc.south-fork.uk/repo</website>
+    <source>https://gitea.south-fork.uk/mauix/plugin.video.iptv_er</source>
+
+    <assets>
+      <icon>resources/ADDON--IPTV-ER.webp</icon>
+      <banner>resources/banner.webp</banner>
+      <fanart>resources/fanart.webp</fanart>
+      <clearlogo>resources/clearlogo.webp</clearlogo>
+    </assets>
+  </extension>
+</addon>
